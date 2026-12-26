@@ -5,7 +5,7 @@ It reads vital signs and room conditions, sends them to two role-based Adafruit 
 dashboards over MQTT, and reacts to commands from the dashboards.
 
 **Live simulation:** https://wokwi.com/projects/484364396094575617
-**Report:** docs/Final_Report.pdf
+**Report:** docs/Final_Intrenship_Report.pdf
 
 ## Features (6 tasks)
 | # | Feature | Summary |
