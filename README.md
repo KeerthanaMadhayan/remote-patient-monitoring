@@ -4,7 +4,7 @@ A simulated patient monitoring system built on the ESP32 in the Wokwi simulator.
 It reads vital signs and room conditions, sends them to two role-based Adafruit IO
 dashboards over MQTT, and reacts to commands from the dashboards.
 
-**Live simulation:** [paste your Wokwi link here]
+**Live simulation:** https://wokwi.com/projects/484364396094575617
 **Report:** docs/Final_Report.pdf
 
 ## Features (6 tasks)
